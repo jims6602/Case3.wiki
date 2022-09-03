@@ -11,23 +11,23 @@ Use case 3: Run a simple java Hello World Program
 
 Setup workspace was the GitHub repository is located.   
 
-![Setup Workspace](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/Eclipse_workspace.png)
+![Setup Workspace](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/Eclipse_workspace.png)
 
 Create a new Maven Project     
 
-![Create Maven Project](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/Eclipse_create_maven.png)   
+![Create Maven Project](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/Eclipse_create_maven.png)   
 
 Click Next  
 
-![Maven Setttings](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/Eclipse_maven_setting.png)   
+![Maven Setttings](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/Eclipse_maven_setting.png)   
 
 Select maven-archetype-quickstart 1.1   
 
-![Maven Achetype](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/Eclispe_maven_achetype.png)    
+![Maven Achetype](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/Eclispe_maven_achetype.png)    
 
 Select the following Maven Archetype Parameters    
 
-![Maven Achetype Parameter](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/Eclipse_maven_archetype_para.png)
+![Maven Achetype Parameter](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/Eclipse_maven_archetype_para.png)
 
 ## Setup 2: Build images using the Dockerfile
 
@@ -129,27 +129,27 @@ archive-tmp  classes  docker-git-hello-world-0.0.1-SNAPSHOT-jar-with-dependencie
 
 ### Step 7: Link your DockerHub with your GitHub repository   
 
-![Link to Github](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/DockerHub_link_github.png)
+![Link to Github](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/DockerHub_link_github.png)
 
 ### Select Create Automated Build   
 
-![Create Automated Build ](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/DockerHub_auto_build.png)  
+![Create Automated Build ](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/DockerHub_auto_build.png)  
 
 ### Select the Github repository   
 
-![Github repository](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/DockerHub_select_repository.png)
+![Github repository](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/DockerHub_select_repository.png)
 
 ### Create Automated Build   
 
-![create_automated_build](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/DockerHub_create_automated_build.png)   
+![create_automated_build](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/DockerHub_create_automated_build.png)   
 
 ### Trigger Build by clicking the trigger button   
 
-![Trigger Build](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/DockerHub_trigger_build.png)   
+![Trigger Build](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/DockerHub_trigger_build.png)   
 
 ### See Build Details by clicking the success    
 
-![Build Details](https://github.com/jims6602/ImageForWiki/DockerExamples/Case3/DockerHub_build_details.png) 
+![Build Details](https://github.com/jims6602/ImageForWiki/blob/main/DockerExamples/Case3/DockerHub_build_details.png) 
 
 ## Step 8: Remove all the containers and images
 
